@@ -1,6 +1,7 @@
 {
   "name": "Scrim-s01uaas",
   "description": "https://scrimba.com/fullstack-path-c0fullstack/~09h",
+  "type": "module",
   "scripts": {
     "start": "vite",
     "dev": "vite",

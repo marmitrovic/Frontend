@@ -1,73 +1,139 @@
 html, body {
-    margin-top: 0;
-    margin-bottom: 0;
+    margin: 0;
     padding: 0;
     font-family: 'Source Sans 3', sans-serif;
     width: 375px;
-    height: 612px;
+    min-height: 100vh;
     margin-left: auto;
     margin-right: auto;
 }
 
-header  {
+header {
     width: 375px;
     height: 67px;
     border-bottom: 1px solid #c4c4c4;
     display: flex;
     justify-content: space-between;
+    align-items: center;
+}
+
+.header-img {
+    margin-left: 10px;
 }
 
 .round-pic {
     width: 50px;
     height: 50px;
     border-radius: 50%;
-    margin: auto 10px;
 }
+
+header > .round-pic {
+    margin: 0 10px;
+}
+
+/* Ispravljeno: feed sada ima punu širinu i služi kao kontejner za sve postove. */
+.feed {
+    width: 375px;
+}
+
 .container {
     width: 375px;
-    height: 545px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #c4c4c4;
 }
-.glava{
-    float: left;    
+
+/* Ispravljeno: avatar i ime sada su pravilno poravnati u jednoj liniji. */
+.post-header {
+    height: 66px;
+    display: flex;
+    align-items: center;
 }
-h1{
+
+.post-header .glava {
+    margin: 0 10px;
+}
+
+.post-header h1,
+.post-header h2 {
+    margin: 0;
+}
+
+h1 {
     font-size: 13px;
     font-weight: bold;
-
 }
-h2{
+
+h2 {
     font-size: 12px;
     font-weight: 300;
 }
-.post{
+
+.post {
     width: 375px;
     height: 375px;
-    display: flex;
-    margin: 15px 0;
+    display: block;
 }
+
+/* Ispravljeno: post-info više nije širok samo 23.3px, zato se tri ikonice ne preklapaju. */
 .post-info {
-    width: 23.3px;
+    width: 375px;
     height: 23.3px;
     display: flex;
-    flex-direction: row;
+    align-items: center;
+    margin-top: 10px;
+}
 
+.like {
+    width: 23.3px;
+    height: 23.3px;
+    margin-left: 10px;
 }
-.like{
-    
-    margin-right: 20px;
+
+/* Ispravljeno: srce sada jasno pokazuje da je klikabilno. */
+.like-btn {
+    cursor: pointer;
 }
-.normal-letters{
+
+.likes {
+    margin: 8px 10px;
+}
+
+.normal-letters {
     font-weight: 300;
     color: #000000;
 }
 
 .caption {
+    margin: 8px 10px;
     font-size: 13px;
 }
 
 .caption strong {
     font-weight: bold;
 }
+
 .caption span {
     font-weight: normal;
+}
+
+.footer {
+    width: 375px;
+    padding: 16px 0;
+    border-top: 1px solid #c4c4c4;
+    text-align: center;
+    font-size: 13px;
+}
+
+.footer p {
+    margin: 0 0 6px;
+}
+
+.footer a {
+    color: #000000;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
 }

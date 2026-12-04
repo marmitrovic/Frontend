@@ -17,7 +17,7 @@ const posts = [
         comment: "i'm feelin a bit stressed tbh",
         likes: 4
     },
-        {
+    {
         name: "Joseph Ducreux",
         username: "jd1735",
         location: "Paris, France",
@@ -28,44 +28,46 @@ const posts = [
     }
 ]
 
-
-
+// Ispravljeno: ovde se čuva glavni element u koji se prikazuju svi postovi.
+const feed = document.getElementById("feed")
 
 function renderPosts() {
-let name =  document.getElementById("name");
-name.textContent = posts[0].name;
+    // Ispravljeno: umesto prikaza samo posts[0], map prolazi kroz sve postove u nizu.
+    feed.innerHTML = posts.map((post, index) => `
+        <article class="container">
+            <div class="post-header">
+                <img class="glava round-pic" src="${post.avatar}" alt="${post.name} profile picture">
+                <div>
+                    <h1>${post.name}</h1>
+                    <h2>${post.location}</h2>
+                </div>
+            </div>
+            <img class="post" src="${post.post}" alt="Post by ${post.name}">
+            <div class="post-info">
+                <!-- Ispravljeno: svako srce zna indeks svog posta. -->
+                <img class="like like-btn" data-index="${index}" src="images/icon-heart.png" alt="like icon">
+                <img class="like" src="images/icon-comment.png" alt="comment icon">
+                <img class="like" src="images/icon-dm.png" alt="share icon">
+            </div>
+            <h1 class="likes" id="likes-${index}">${post.likes} likes</h1>
+            <p class="caption">
+                <strong>${post.username}</strong>
+                <span class="normal-letters">${post.comment}</span>
+            </p>
+        </article>
+    `).join("")
 
-
-let location = document.getElementById("location");
-location.textContent = posts[0].location;
-
-let avatar = document.getElementById("avatar");
-avatar.src = posts[0].avatar;
-
-let post = document.getElementById("post");
-post.src = posts[0].post;
-
-
-let likes = document.getElementById("likes");
-likes.textContent = posts[0].likes + " likes";
-let likeBtn = document.getElementById("like-btn");
-likeBtn.addEventListener("click", function() {
-    posts[0].likes++;
-    likes.textContent = posts[0].likes + " likes";
-})
-
-
-let username = document.getElementById("username");
-username.textContent =  posts[0].username;
-
-let comment = document.getElementById("comment");
-comment.textContent = posts[0].comment;
-
-
-    
+    // Ispravljeno: nepotrebna onclick="increaseLikes()" funkcija zamenjena ovim addEventListener događajima.
+    document.querySelectorAll(".like-btn").forEach(button => {
+        button.addEventListener("click", function() {
+            const postIndex = Number(button.dataset.index)
+            posts[postIndex].likes++
+            document.getElementById(`likes-${postIndex}`).textContent = `${posts[postIndex].likes} likes`
+        })
+    })
 }
 
-renderPosts();
+renderPosts()
 
 
 

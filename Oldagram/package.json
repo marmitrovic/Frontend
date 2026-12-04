@@ -1,6 +1,7 @@
 {
   "name": "Scrim-s01kgac",
   "description": "https://scrimba.com/fullstack-path-c0fullstack/~0cv/s0n2ep6uhg/head",
+  "type": "module",
   "scripts": {
     "start": "vite",
     "dev": "vite",

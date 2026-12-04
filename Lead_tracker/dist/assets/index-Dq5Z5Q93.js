@@ -1,0 +1,7 @@
+(function(){let e=document.createElement(`link`).relList;if(e&&e.supports&&e.supports(`modulepreload`))return;for(let e of document.querySelectorAll(`link[rel="modulepreload"]`))n(e);new MutationObserver(e=>{for(let t of e)if(t.type===`childList`)for(let e of t.addedNodes)e.tagName===`LINK`&&e.rel===`modulepreload`&&n(e)}).observe(document,{childList:!0,subtree:!0});function t(e){let t={};return e.integrity&&(t.integrity=e.integrity),e.referrerPolicy&&(t.referrerPolicy=e.referrerPolicy),t.credentials=e.crossOrigin===`use-credentials`?`include`:e.crossOrigin===`anonymous`?`omit`:`same-origin`,t}function n(e){if(e.ep)return;e.ep=!0;let n=t(e);fetch(e.href,n)}})();var e=[],t=document.getElementById(`input-el`),n=document.getElementById(`input-btn`),r=document.getElementById(`ul-el`),i=document.getElementById(`delete-btn`),a=JSON.parse(localStorage.getItem(`myLeads`)),o=document.getElementById(`tab-btn`);a&&(e=a,s(e)),o.addEventListener(`click`,function(){chrome.tabs.query({active:!0,currentWindow:!0},function(t){e.push(t[0].url),localStorage.setItem(`myLeads`,JSON.stringify(e)),s(e)})});function s(e){let t=``;for(let n=0;n<e.length;n++)t+=`
+            <li>
+                <a target='_blank' href='${e[n]}'>
+                    ${e[n]}
+                </a>
+            </li>
+        `;r.innerHTML=t}i.addEventListener(`dblclick`,function(){localStorage.clear(),e=[],s(e)}),n.addEventListener(`click`,function(){e.push(t.value),t.value=``,localStorage.setItem(`myLeads`,JSON.stringify(e)),s(e)});

@@ -1,2 +1,12 @@
-# Meta-Front-End-Developer-PC-m4l1_managing_a_project
-Creating own repo for Coursera course. Original link does not work: https://github.com/Meta-Front-End-Developer-PC/m4l1_managing_a_project
+# Meta Project Exercise
+
+A frontend project created while practicing project setup and version control.
+
+## Run locally
+
+Open the project files in a browser or code editor.
+
+## Connect
+
+- [GitHub](https://github.com/marmitrovic)
+- [LinkedIn](https://www.linkedin.com/in/mmitrovi/)
