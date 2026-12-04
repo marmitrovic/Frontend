@@ -1,0 +1,79 @@
+body {
+    
+    margin: 0;
+    background-color: #1C1C1C;
+    color: #4ADF86;
+}
+#main{
+    background-color: #1F2937;
+    width: 550;    
+    height: 550px;
+    padding-left: 52px;
+    padding-left: 52px;
+    padding-top: 115px;
+    margin-top: 64px;
+    margin-left: 30px;
+    margin-bottom: 64px;
+}
+
+h1{
+    width: 354px;
+    height: 80px;
+    font-family: "Karla", sans-serif;
+    font-size: 40px;
+    letter-spacing: -2.5px;
+    font-weight: 800;
+}
+#gn{
+    color: whitesmoke;
+}
+
+h3{
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  font-weight: normal;
+  font-style: normal;
+    color: #D5D4D8;
+    width: 372px;
+    height: 28px;
+    margin-bottom: 51px;
+
+}
+
+.gp{
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    background-color: #10B981;
+    color: #ECFDF5;
+    border: none;
+    width: 191px;
+    height: 42px;
+     border-radius: 6px;
+}
+
+.btn{
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    width: 211px;
+    height: 39px;
+    background-color: #273549;
+    border: none;
+    color: inherit;
+    border-radius: 6px;
+
+    
+
+
+}
+
+
+#second-pass{
+    margin-left: 25px;
+}
+.line{
+    background-color: #2F3E53;
+    width: 446px;
+    height: 0.56px;
+    margin-top: 34.5px;
+    margin-bottom: 39.5px;
+}

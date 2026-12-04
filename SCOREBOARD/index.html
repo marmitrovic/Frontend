@@ -1,0 +1,30 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div class="container">
+            <div>
+                <h3 class="names" >HOME</h3>
+                
+                
+                <h1 class="points" id="home-team-points">0</h1>
+            
+                <button onclick="onePoint()">+1</button>
+                <button onclick="twoPoint()">+2</button>
+                <button onclick="threePoint()">+3</button>
+            </div>
+            <div>
+                <h3 class="names">AWAY</h3>
+                
+                <h1 class="points" id="guest-team-points">0</h1>
+                
+                <button onclick="guestOnePoint()">+1</button>
+                <button onclick="guestTwoPoint()">+2</button>
+                <button onclick="guestThreePoint()">+3</button>
+            </div>
+        </div>
+        <button onclick="restartGame()" class="restart-btn">NEW GAME</button>
+        <script src="index.js"></script>
+    </body>
+</html>
