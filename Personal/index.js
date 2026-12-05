@@ -86,4 +86,43 @@ function favouriteFruit(theme) {
     } 
 }
 
+const qrDialog = document.querySelector("#qrDialog");
+const openQrButton = document.querySelector("#openQr");
+const closeQrButton = document.querySelector("#closeQr");
+
+openQrButton.addEventListener("click", () => {
+  if (typeof qrDialog.showModal === "function") {
+    qrDialog.showModal();
+  } else {
+    qrDialog.setAttribute("open", "");
+  }
+});
+
+closeQrButton.addEventListener("click", () => {
+  qrDialog.close();
+});
+
+qrDialog.addEventListener("click", (event) => {
+  const bounds = qrDialog.getBoundingClientRect();
+  const clickedOutside =
+    event.clientX < bounds.left ||
+    event.clientX > bounds.right ||
+    event.clientY < bounds.top ||
+    event.clientY > bounds.bottom;
+
+  if (clickedOutside) {
+    qrDialog.close();
+  }
+});
+
+const projectsToggle = document.querySelector("#projectsToggle");
+const moreProjects = document.querySelector("#moreProjects");
+
+projectsToggle.addEventListener("click", () => {
+  const isExpanded = projectsToggle.getAttribute("aria-expanded") === "true";
+
+  projectsToggle.setAttribute("aria-expanded", String(!isExpanded));
+  moreProjects.hidden = isExpanded;
+});
+
 
