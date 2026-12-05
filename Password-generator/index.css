@@ -68,7 +68,7 @@ h3{
 
 
 #second-pass{
-    margin-left: 25px;
+    display: none;
 }
 .line{
     background-color: #2F3E53;
@@ -76,4 +76,15 @@ h3{
     height: 0.56px;
     margin-top: 34.5px;
     margin-bottom: 39.5px;
+}
+
+#dbtn {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+#copy-status {
+    font-family: "Inter", sans-serif;
+    color: #D5D4D8;
 }

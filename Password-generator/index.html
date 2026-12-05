@@ -14,12 +14,12 @@
             <div >
                 <h1> <div id="gn">Generate a</div> random password</h1>
                 <h3>Never use an insecure password again.</h3>
-                <button onclick="generate()" class="gp">Generate passwords</button>
+                <button onclick="generate()" class="gp">Generate password</button>
                 <h3 class="line"></h3>
             </div>
             <div id="dbtn">
-                <button id="first-pass" class="btn"></button>
-                <button id="second-pass" class="btn"></button>
+                <button id="first-pass" class="btn" type="button" onclick="copyPassword()" aria-label="Copy generated password"></button>
+                <span id="copy-status" aria-live="polite"></span>
             </div>
         </div>
         <footer style="text-align:center;padding:16px;border-top:1px solid #c4c4c4;font-size:14px;">
