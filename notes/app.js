@@ -115,7 +115,7 @@ if (values == NULL) {
     return 1;
 }
 
-/* Initialize and use the allocation explicitly. */
+// Initialize and use the allocation explicitly.
 free(values);</code></pre>
             <h2>A useful rule of thumb</h2>
             <p>Prototype in Python. Measure the slow or fragile part. If profiling shows that one bounded workload is the bottleneck, replace that narrow piece in C or use an existing optimized native library.</p>
@@ -211,7 +211,7 @@ async function openNote(id) {
     document.querySelector("meta[property='og:title']").setAttribute("content", `${note.title} — Field Notes`);
     document.querySelector("meta[property='og:description']").setAttribute("content", note.summary);
     document.querySelector("meta[name='description']").setAttribute("content", note.summary);
-    document.title = `${note.title} — Field Notes`;
+    document.title = `~/ ${note.title} — Field Notes`;
 
     library.hidden = true;
     reader.hidden = false;
@@ -289,7 +289,7 @@ function closeReader() {
     document.querySelector("meta[property='og:title']").setAttribute("content", "Field Notes from the Terminal");
     document.querySelector("meta[property='og:description']").setAttribute("content", "Short technical breakdowns on Linux, C, Python, and computer systems.");
     document.querySelector("meta[name='description']").setAttribute("content", "Short technical field notes on Linux, C, Python, and computer systems.");
-    document.title = "Field Notes from the Terminal";
+    document.title = "~/ Field Notes from the Terminal";
     window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
