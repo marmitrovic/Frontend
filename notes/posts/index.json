@@ -1,0 +1,29 @@
+[
+  {
+    "id": "va-list-in-c",
+    "file": "va-list-in-c.md",
+    "title": "Understanding va_list and Variadic Arguments Without Guessing Types",
+    "date": "2026-12-05",
+    "readingTime": 6,
+    "tag": "C",
+    "summary": "A practical look at how C passes variadic arguments and why the format string—not the compiler—defines each argument's type."
+  },
+  {
+    "id": "ctrl-c-signals",
+    "file": "ctrl-c-signals.md",
+    "title": "What Actually Happens on Ctrl+C (PTY, Line Discipline & SIGINT)",
+    "date": "2026-12-02",
+    "readingTime": 7,
+    "tag": "Linux",
+    "summary": "Follow the keystroke from terminal input through the PTY line discipline and foreground process group to the SIGINT signal."
+  },
+  {
+    "id": "python-vs-c",
+    "file": "python-vs-c.md",
+    "title": "Quick Scripting vs. Low-Level C: Knowing When to Reach for Each",
+    "date": "2026-11-28",
+    "readingTime": 5,
+    "tag": "Python",
+    "summary": "A simple decision framework for choosing Python for iteration and C for precise control over memory, CPU, and interfaces."
+  }
+]
